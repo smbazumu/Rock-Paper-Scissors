@@ -46,7 +46,7 @@ function playGame() {
             target.appendChild(gamePlay1)
             target.appendChild(gamePlay2)
 
-            result.value = "Left Player wins"
+            result.value = "Left player wins"
         } else if (random1 === 1 && random2 === 3) {
             gamePlay1.src = "paper.png"
             gamePlay2.src = "scissors.jpeg"
@@ -162,6 +162,7 @@ function playGame() {
 }
 function restartGame() {
     target.innerHTML = ""
+    result.value = ""
 }
 
 document.addEventListener("keydown", function(event) {
